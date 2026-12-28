@@ -44,7 +44,7 @@ Total combinations:
 
 2^8 × 2^8 × 2^3 = 524,288
 
-##Skills Developed
+## Skills Developed
 
 -Combinational RTL design
 -Self-checking testbench development
